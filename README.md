@@ -1,16 +1,29 @@
-## Hi there 👋
+Hii My Name is Suryansh Kumar.
+💫 About Me:
+🚀 I’m a Computer Science student focused on building real-world projects.
 
-<!--
-**suryanshKumar-007/suryanshKumar-007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Currently working on: [webstie]
+🤝 Looking to collaborate on: Web Dev / Python / Open Source / C
+🧠 Currently learning: DSA + [tech stack like React / Node / Python]
+❓ Ask me about: C, JavaScript, basic DSA, problem-solving , C++
+⚡ Fun fact: I love building things from scratch and improving daily
 
-Here are some ideas to get you started:
+🌐 Socials:
+Discord Instagram LinkedIn X email
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tech Stack:
+C C++ JavaScript HTML5 Python AWS Cloudflare Django Flask Jinja MySQL Postgres GitHub Actions Git
+
+📊 GitHub Stats:
+
+
+
+
+
+
+🏆 GitHub Trophies
+
+
+🔝 Top Contributed Repo
+
+
