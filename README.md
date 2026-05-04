@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 I'm a Computer Science student focused on building real-world projects.<br><br>💻 Currently working on: [website]<br>🤝 Looking to collaborate on: Web Dev / Python / Open Source / C <br>🧠 Currently learning: DSA + [tech stack like React / Node / Python]<br>❓ Ask me about: C, JavaScript, basic DSA, problem-solving , C++<br>⚡ Fun fact: I love building things from scratch and improving daily
+🚀 I'm a Computer Science student focused on building real-world projects.<br><br>💻 Currently working on: [website]<br>🤝 Looking to collaborate on: Web Dev / Python / Open Source / C <br>🧠 Currently learning: DSA + [tech stack like React / Node / Python]<br>❓ Ask me about: C, JavaScript, basic DSA, problem-solving , C++<br>⚡ Fun fact: I love building things from scratch and improving daily.
 
 
 ## 🌐 Socials:
